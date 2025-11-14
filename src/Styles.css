@@ -1,0 +1,9 @@
+:root{font-family:Inter, system-ui, Arial, sans-serif}
+body{margin:0;background:#f4f6fb;color:#0f172a}
+.container{max-width:900px;margin:2rem auto;padding:1rem}
+header{display:flex;justify-content:space-between;align-items:center}
+nav a{margin-right:8px}
+.card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06);margin-top:1rem}
+.student-row{display:flex;justify-content:space-between;padding:0.5rem 0;border-bottom:1px solid #eee}
+input{display:block;padding:8px;margin:6px 0;width:100%;box-sizing:border-box}
+button{padding:8px 12px;margin-left:8px}

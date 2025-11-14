@@ -1,0 +1,90 @@
+/* EditStudent.css */
+
+.form-card {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background-color: #f9fafb;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+.form-table {
+  display: table;
+  width: 100%;
+}
+
+.form-row {
+  display: table-row;
+  margin-bottom: 15px;
+}
+
+.form-label,
+.form-input {
+  display: table-cell;
+  padding: 8px 10px;
+  vertical-align: middle;
+}
+
+.form-label {
+  width: 30%;
+  font-weight: bold;
+  color: #374151;
+}
+
+.form-input input,
+.form-input textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.form-input input:focus,
+.form-input textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.form-input textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+.save-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #3b82f6;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.save-btn:hover {
+  background-color: #2563eb;
+}
+
+@media (max-width: 600px) {
+  .form-label {
+    display: block;
+    width: 100%;
+    margin-bottom: 5px;
+  }
+  .form-input {
+    display: block;
+    width: 100%;
+  }
+}
